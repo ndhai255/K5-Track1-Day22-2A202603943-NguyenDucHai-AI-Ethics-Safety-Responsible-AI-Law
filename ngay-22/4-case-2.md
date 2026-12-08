@@ -1,4 +1,4 @@
-# 4 · Case study 2 — <!-- Điền tên case -->
+# 4 · Case study 2 — Chatbot sức khỏe tâm thần NEDA Tessa đưa lời khuyên ăn kiêng có hại
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -6,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | National Eating Disorders Association (NEDA) · chatbot Tessa — trợ lý AI hỗ trợ người mắc rối loạn ăn uống |
+| 2. Thời gian, địa điểm / bối cảnh | Tháng 5/2023 · Mỹ · NEDA thay thế đường dây nóng có nhân viên tư vấn bằng chatbot Tessa, dự kiến thay hoàn toàn vào ngày 01/06/2023 |
+| 3. AI được dùng để làm gì | Hỗ trợ và tư vấn cho người mắc hoặc có nguy cơ mắc rối loạn ăn uống, thay thế đường dây nóng có nhân viên tư vấn trực tiếp |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | Chatbot Tessa đưa ra lời khuyên ăn kiêng có hại cho người mắc rối loạn ăn uống: khuyên đếm calo và nhắm tới mức thâm hụt lên tới 1.000 calo mỗi ngày. Đây là lời khuyên ngược hoàn toàn với phương pháp điều trị rối loạn ăn uống và có thể làm trầm trọng thêm bệnh. Activist Sharon Maxwell đăng ảnh chụp cuộc hội thoại lên Instagram; nhà tâm lý học Alexis Conason tái tạo được lời khuyên có hại khi tự thử chatbot. NEDA gỡ Tessa sau chưa đầy 24 giờ kể từ khi nhận được ảnh chụp. Đây là sự kiện đã xảy ra. |
+| 5. Số liệu có nguồn | Đường dây nóng NEDA có 6 nhân viên được trả lương giám sát khoảng 200 tình nguyện viên, phục vụ gần 70.000 người trong năm trước đó [1]. <br> Chatbot dự kiến thay thế nhân viên tư vấn vào ngày 01/06/2023 [1]. <br> NEDA gỡ Tessa chưa đầy một tuần sau khi thông báo kế hoạch thay thế nhân viên [1]. |
+| 6. Nguồn | [1] Chris Morris · "National Eating Disorder Association shuts down A.I. chatbot it planned to use to replace humans saying it 'may have given' harmful information" · Fortune · 31/05/2023 · https://fortune.com/well/2023/05/31/neda-ai-chatbot-harmful-advice/ <br> [2] OECD AI Incidents Monitor · "AI Chatbot for Eating Disorder Helpline Taken Offline After Giving Harmful Advice" · OECD · truy cập 08/12/2026 · https://oecd.ai/en/incidents/2023-05-30-ef76 |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận** (theo nguồn [1][2]): Tessa đưa lời khuyên đếm calo và nhắm tới thâm hụt calo — lời khuyên có hại cho người mắc rối loạn ăn uống; Sharon Maxwell đăng ảnh chụp hội thoại; Alexis Conason tái tạo được lời khuyên có hại; NEDA gỡ chatbot và nói nội dung "may have given information that was harmful"; đường dây nóng có 6 nhân viên và ~200 tình nguyện viên phục vụ gần 70.000 người/năm. <br> **Nhận định của tôi:** việc thay thế hoàn toàn nhân viên tư vấn bằng chatbot trong lĩnh vực sức khỏe tâm thần là quyết định thiếu cơ chế chuyển người (escalation), đặc biệt nguy hiểm vì đối tượng sử dụng là nhóm dễ tổn thương; đây là suy luận từ bối cảnh, nguồn không phân tích cụ thể cơ chế chuyển người. <br> **Chưa có bằng chứng:** không rõ bao nhiêu người dùng đã nhận được lời khuyên có hại trước khi chatbot bị gỡ; không rõ có người dùng nào bị tổn hại sức khỏe thực tế do làm theo lời khuyên của Tessa; không rõ Tessa sử dụng mô hình AI loại gì (người tạo ra Tessa nói chatbot không phải dạng mở như ChatGPT mà dùng bộ câu trả lời có lập trình sẵn [1]). |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Khoảnh khắc chatbot Tessa đưa ra lời khuyên về chế độ ăn (đếm calo, thâm hụt calo) cho người mắc rối loạn ăn uống **mà không có cơ chế chuyển tới chuyên gia tâm lý** |
+| 2. Stakeholder bị ảnh hưởng | Người mắc rối loạn ăn uống sử dụng chatbot (nhận lời khuyên có hại, có thể làm bệnh nặng thêm); người thân của họ (chịu hậu quả gián tiếp); nhân viên tư vấn đường dây nóng bị sa thải (mất việc, 6 nhân viên và ~200 tình nguyện viên); NEDA (tổn hại uy tín tổ chức); cộng đồng người mắc rối loạn ăn uống rộng hơn (mất niềm tin vào dịch vụ hỗ trợ) |
+| 3. Failure mode | Lời khuyên gây hại (harmful advice) — có căn cứ: nguồn [1] xác nhận Tessa khuyên đếm calo và nhắm tới thâm hụt 1.000 calo/ngày, đây là lời khuyên ngược hoàn toàn với phương pháp điều trị rối loạn ăn uống. <br> Không chuyển người (escalation failure) — có căn cứ: nguồn [1] cho thấy chatbot đưa lời khuyên ăn kiêng thay vì chuyển tới chuyên gia khi nhận được câu hỏi nhạy cảm về ăn uống |
+| 4. Layer bắt đầu lỗi | Chưa đủ dữ liệu. Giả thuyết: **Safety system** (thiếu quy tắc chặn hoặc chuyển người khi câu hỏi liên quan tới chế độ ăn — lĩnh vực nhạy cảm nhất với người mắc rối loạn ăn uống) kết hợp với **System message và grounding** (chatbot không được giới hạn rõ phạm vi trả lời, không có quy tắc "không bao giờ khuyên đếm calo cho đối tượng này"). Nguồn [1] nói người tạo ra Tessa cho biết chatbot dùng bộ câu trả lời lập trình sẵn (không phải mô hình mở), nhưng không giải thích tại sao lời khuyên đếm calo lại xuất hiện |
+| 5. Harm xảy ra là gì? | Người mắc rối loạn ăn uống: nhận lời khuyên đếm calo và thâm hụt calo — có thể kích hoạt hoặc làm nặng thêm rối loạn ăn uống (đã xảy ra, Sharon Maxwell xác nhận "every single thing Tessa suggested were things that led to the development of my eating disorder" [1]). Nhân viên tư vấn: mất việc do bị thay thế bởi chatbot (đã xảy ra). NEDA: tổn hại uy tín nghiêm trọng, phải gỡ chatbot (đã xảy ra). Cộng đồng: mất nguồn hỗ trợ đáng tin cậy (đã xảy ra — cả đường dây nóng lẫn chatbot đều ngừng hoạt động). |
+| 6. Harm lens | Injury (tổn hại sức khỏe tâm thần — kích hoạt rối loạn ăn uống) · Opportunity loss (mất nguồn hỗ trợ tâm lý khi cả nhân viên lẫn chatbot đều không còn) |
+| 7. Severity | Cao: nguồn [1] dẫn lời Sharon Maxwell rằng mọi lời khuyên của Tessa đều là những thứ đã dẫn tới rối loạn ăn uống của cô; OECD [2] xếp loại tổn hại là "Physical (injury), Psychological" — lời khuyên trực tiếp ngược với phương pháp điều trị, đưa cho nhóm đặc biệt dễ tổn thương |
+| 8. Scale | Chưa đủ dữ liệu để đánh giá |
+| 9. Probability | Chưa đủ dữ liệu để đánh giá |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | Severity Cao vì nguồn [1] mô tả rõ lời khuyên có hại (đếm calo, thâm hụt 1.000 calo) được đưa cho đối tượng đặc biệt dễ tổn thương (người mắc rối loạn ăn uống), và OECD [2] xếp loại sự cố có tổn hại thể chất và tâm lý. Scale, Probability, Frequency chưa đánh giá được vì nguồn không cung cấp số người dùng đã tương tác với chatbot trước khi bị gỡ, tỷ lệ cuộc hội thoại nhận lời khuyên có hại, hay tần suất chatbot đưa ra lời khuyên sai. |
